@@ -1,9 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://a01110645845-ai.github.io/yahya-samir-kamel/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/yahya-samir-kamel-portrait.jpg</image:loc>
+      <image:title>بورتريه الشاعر والكاتب المصري يحيى سمير كامل</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/luxor-book-fair-5.jpg</image:loc>
+      <image:title>يحيى سمير كامل في معرض الأقصر الخامس للكتاب 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/south-upper-egypt-award-2021.jpg</image:loc>
+      <image:title>تكريم الشاعر يحيى سمير كامل من إقليم جنوب الصعيد الثقافي 2021</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/luxor-poetry-blue-suit.jpg</image:loc>
+      <image:title>الشاعر يحيى سمير كامل في بيت الشعر بالأقصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/luxor-poetry-reading.jpg</image:loc>
+      <image:title>إلقاء شعري للشاعر يحيى سمير كامل ببيت الشعر بالأقصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/live-stage-reading-1.jpg</image:loc>
+      <image:title>أمسية شعرية مباشرة للشاعر يحيى سمير على المسرح</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/live-stage-reading-2.jpg</image:loc>
+      <image:title>يحيى سمير كامل خلال إحدى الأمسيات الشعرية المفتوحة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/sharjah-tv-interview-1.jpg</image:loc>
+      <image:title>حوار تليفزيوني للشاعر يحيى سمير كامل مع قناة الشارقة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/sharjah-tv-interview-2.jpg</image:loc>
+      <image:title>لقاء إعلامي للشاعر يحيى سمير أمام منصة بيت الشعر بالأقصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/sharjah-tv-interview-3.jpg</image:loc>
+      <image:title>حديث صحفي للشاعر يحيى سمير كامل بمكتبة بيت الشعر بالأقصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/sharjah-tv-interview-5.jpg</image:loc>
+      <image:title>لقاء إعلامي للشاعر يحيى سمير كامل في بيت الشعر بالأقصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://a01110645845-ai.github.io/yahya-samir-kamel/images/writers-union-luxor.jpg</image:loc>
+      <image:title>يحيى سمير كامل في فعالية باتحاد كتاب مصر فرع الأقصر</image:title>
+    </image:image>
   </url>
 </urlset>
