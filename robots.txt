@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a01110645845-ai.github.io/yahya-samir-kamel/sitemap.xml
